@@ -4,4 +4,4 @@ It's a Java based Raspberry Pi RC Servo Hex robot controller project. The robot 
 
 The Pulse Width Modulation (PWM) servo driver is based on the PCA9685 chip from NXP Semiconductors.
 
-Please check out my blog to follow the progress of development [http://ww.margic.com/](http://www.margic.com/)
+Please check out my blog to follow the progress of development [http://www.margic.com/](http://www.margic.com/)
